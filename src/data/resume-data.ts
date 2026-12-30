@@ -18,8 +18,11 @@ export const RESUME_DATA: ResumeData = {
         url: "https://www.linkedin.com/in/andystyles-21829463",
         icon: "linkedin",
       },
-      // To add GitHub:
-      // { name: "GitHub", url: "https://github.com/<username>", icon: "github" },
+      {
+        name: "GitHub",
+        url: "https://github.com/Andystyles30",
+        icon: "github",
+      },
     ],
   },
   skills: [
