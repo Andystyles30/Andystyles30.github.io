@@ -1,8 +1,10 @@
 import { GlobeIcon, MailIcon, MapPinIcon, PhoneIcon } from "lucide-react";
+import Image from "next/image";
 import type React from "react";
 import { GitHubIcon } from "@/components/icons/github-icon";
 import { LinkedInIcon } from "@/components/icons/linkedin-icon";
 import { XIcon } from "@/components/icons/x-icon";
+import avatar from "@/data/avatar.jpg";
 import { RESUME_DATA } from "@/data/resume-data";
 import {
   type ContactIcon,
@@ -122,6 +124,15 @@ export function Header() {
 
         <PrintContact links={contactLinks} />
       </div>
+
+      <Image
+        className="size-28 shrink-0 rounded-xl bg-muted object-cover ring-1 ring-muted print:hidden"
+        src={avatar}
+        alt={RESUME_DATA.name}
+        width={112}
+        height={112}
+        preload={true}
+      />
     </header>
   );
 }
