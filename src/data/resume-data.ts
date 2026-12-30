@@ -15,7 +15,7 @@ export const RESUME_DATA: ResumeData = {
     social: [
       {
         name: "LinkedIn",
-        url: "https://www.linkedin.com/in/andystyles-21829463",
+        url: "https://www.linkedin.com/in/andy-styles-21829463",
         icon: "linkedin",
       },
       {
